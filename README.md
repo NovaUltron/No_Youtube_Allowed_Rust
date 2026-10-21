@@ -18,7 +18,7 @@ No_Youtube_Allowed_Rust is the rust version of the original No YouTube Allowed. 
 >[!note]- how to make this run on log in
 >these steps are only for windows users
    step1: press windows + R key then type shell:startup.
-   step2: move or copy the .exe or .rs into the shell:startup.
+   step2: move or copy the run_background.bat into shell:startup.
    step3: log in for it auto start.
 
 >[!important]- License
@@ -26,3 +26,6 @@ No_Youtube_Allowed_Rust is the rust version of the original No YouTube Allowed. 
 
 >[!important]- Updates
 >Unlike the original python No Youtube Allowed which will now no longer receive update this new rust version which is No_Youtube_Allowed_Rust will keep getting weekly or monthly updates from the creator.
+
+>[!note]- Contributions
+>i would like to be the only contributor to my project, but you people can still help by testing and finding bugs in my releases.
