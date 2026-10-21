@@ -18,7 +18,7 @@ No_Youtube_Allowed_Rust is the rust version of the original No YouTube Allowed. 
 >[!note]- how to make this run on log in
 >these steps are only for windows users
    step1: press windows + R key then type shell:startup.
-   step2: move or copy the run_background.bat into shell:startup.
+   step2: move or copy the No_Youtube_Allowed_Rust.exe into shell:startup.
    step3: log in for it auto start.
 
 >[!important]- License
