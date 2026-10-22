@@ -56,7 +56,7 @@ slint::slint! {
     export component SetupWizard inherits Window {
         title: "First-Time Configuration Wizard";
         width: 450px;
-        height: 250px;
+        height: 280px;
         background: Palette.background;
         always-on-top: true;
 
@@ -74,14 +74,15 @@ slint::slint! {
                     color: Palette.foreground;
                     colspan: 4;
                     wrap: word-wrap;
+                    horizontal-alignment: center;
                 }
             }
 
             Row {
-                youtube-badge := CustomBadge { icon-source: @image-url("assets/youtube.png"); checked: true; }
-                insta-badge   := CustomBadge { icon-source: @image-url("assets/Instagram.png"); }
-                fb-badge      := CustomBadge { icon-source: @image-url("assets/facebook.png"); }
-                reddit-badge  := CustomBadge { icon-source: @image-url("assets/reddit.png"); }
+                HorizontalLayout { alignment: center; youtube-badge := CustomBadge { icon-source: @image-url("assets/youtube.png"); checked: true; } }
+                HorizontalLayout { alignment: center; insta-badge   := CustomBadge { icon-source: @image-url("assets/Instagram.png"); } }
+                HorizontalLayout { alignment: center; fb-badge      := CustomBadge { icon-source: @image-url("assets/facebook.png"); } }
+                HorizontalLayout { alignment: center; reddit-badge  := CustomBadge { icon-source: @image-url("assets/reddit.png"); } }
             }
 
             Row {
@@ -117,7 +118,7 @@ slint::slint! {
             alignment: center;
 
             Text {
-                text: "You are not allowed to watch this platform!";
+                text: "You are not allowed to watch this website!";
                 font-size: 16px;
                 horizontal-alignment: center;
                 color: Palette.foreground;

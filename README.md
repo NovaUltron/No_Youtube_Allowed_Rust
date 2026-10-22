@@ -29,3 +29,6 @@ No_Youtube_Allowed_Rust is the rust version of the original No YouTube Allowed. 
 
 >[!note]- Contributions
 >i would like to be the only contributor to my project, but you people can still help by testing and finding bugs in my releases.
+
+>[!note]- Future Releases
+>the upcoming releases after V2.3 will be V2.8 and V3.0. V2.8 will add a dedicated updater.exe and a updater.rs to update No_Youtube_Allowed_Rust. V3.0 will change the GUI library from slint to CXX-Qt, this change could take longer time. Other Future Releases will be dicussed in future READMEs.
