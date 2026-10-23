@@ -25,10 +25,10 @@ No_Youtube_Allowed_Rust is the rust version of the original No YouTube Allowed. 
 >this repository is licensed under MIT. anyone can do anything to it.
 
 >[!important]- Updates
->Unlike the original python No Youtube Allowed which will now no longer receive update this new rust version which is No_Youtube_Allowed_Rust will keep getting weekly or monthly updates from the creator.
+>Unlike the original python No Youtube Allowed which will now no longer receive update this new rust version which is No_Youtube_Allowed_Rust will keep getting weekly or monthly updates from the creator. with V2.8, you can use updater.exe in updater folder to update.
 
 >[!note]- Contributions
 >i would like to be the only contributor to my project, but you people can still help by testing and finding bugs in my releases.
 
 >[!note]- Future Releases
->the upcoming releases after V2.3 will be V2.8 and V3.0. V2.8 will add a dedicated updater.exe and a updater.rs to update No_Youtube_Allowed_Rust. V3.0 will change the GUI library from slint to CXX-Qt, this change could take longer time. Other Future Releases will be dicussed in future READMEs.
+>the upcoming releases after V2.8 will be V3.0 and V4.0. V3.0 will change the GUI library from slint to CXX-Qt and V4.0 will replace updater with a full fledge manager. alongside V4.0 will release V4.0 stripped as a different repository called No_Youtube_Allowed_Rust_strip. Future version will be talked about in future READMEs.
